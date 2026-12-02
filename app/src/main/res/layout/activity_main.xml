@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F4F6F4" android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ===== Cabecera verde ===== -->
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:id="@+id/header" android:background="@drawable/bg_header"
+            android:orientation="vertical" android:gravity="center_horizontal"
+            android:paddingTop="28dp" android:paddingBottom="36dp"
+            android:paddingHorizontal="24dp">
+
+            <FrameLayout
+                android:layout_width="120dp" android:layout_height="120dp"
+                android:background="@drawable/bg_circulo_blanco" android:padding="14dp"
+                android:elevation="6dp">
+                <ImageView
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:src="@drawable/escudo_uteq" android:scaleType="fitCenter"
+                    android:contentDescription="Escudo UTEQ"/>
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="UTEQ"
+                android:textSize="40sp" android:textStyle="bold" android:textColor="#FFFFFF"
+                android:letterSpacing="0.08"/>
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Universidad Técnica Estatal de Quevedo"
+                android:textSize="14sp" android:textColor="#E8F5E9"/>
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:text="Avanzamos junto a ti"
+                android:textSize="15sp" android:textStyle="italic" android:textColor="#FFD54F"/>
+        </LinearLayout>
+
+        <!-- ===== Opciones ===== -->
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="24dp" android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"
+            android:text="Explora" android:textSize="20sp" android:textStyle="bold"
+            android:textColor="#263238"/>
+
+        <!-- Noticias -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/btnNoticias"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp" android:layout_marginVertical="8dp"
+            android:clickable="true" android:focusable="true"
+            app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="18dp"
+            app:cardElevation="3dp" app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:padding="16dp">
+                <ImageView
+                    android:layout_width="56dp" android:layout_height="56dp"
+                    android:background="@drawable/bg_icono" android:backgroundTint="#E8F5E9"
+                    android:padding="14dp" android:src="@drawable/ic_noticias"
+                    android:contentDescription="Noticias"/>
+                <LinearLayout
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginStart="16dp"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Noticias UTEQ" android:textSize="17sp"
+                        android:textStyle="bold" android:textColor="#263238"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Últimas 10 noticias institucionales"
+                        android:textSize="13sp" android:textColor="#78909C"/>
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="24dp" android:layout_height="24dp"
+                    android:src="@drawable/ic_flecha" android:contentDescription="Abrir"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Videos -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/btnVideos"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp" android:layout_marginVertical="8dp"
+            android:clickable="true" android:focusable="true"
+            app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="18dp"
+            app:cardElevation="3dp" app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:padding="16dp">
+                <ImageView
+                    android:layout_width="56dp" android:layout_height="56dp"
+                    android:background="@drawable/bg_icono" android:backgroundTint="#FFEBEE"
+                    android:padding="14dp" android:src="@drawable/ic_youtube"
+                    android:contentDescription="Videos"/>
+                <LinearLayout
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginStart="16dp"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Resúmenes semanales" android:textSize="17sp"
+                        android:textStyle="bold" android:textColor="#263238"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Videos de UTEQ Noticias en YouTube"
+                        android:textSize="13sp" android:textColor="#78909C"/>
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="24dp" android:layout_height="24dp"
+                    android:src="@drawable/ic_flecha" android:contentDescription="Abrir"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Revistas -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/btnRevistas"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp" android:layout_marginVertical="8dp"
+            android:clickable="true" android:focusable="true"
+            app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="18dp"
+            app:cardElevation="3dp" app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:padding="16dp">
+                <ImageView
+                    android:layout_width="56dp" android:layout_height="56dp"
+                    android:background="@drawable/bg_icono" android:backgroundTint="#FFF8E1"
+                    android:padding="14dp" android:src="@drawable/ic_revista"
+                    android:contentDescription="Revistas"/>
+                <LinearLayout
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginStart="16dp"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Revista Mensual" android:textSize="17sp"
+                        android:textStyle="bold" android:textColor="#263238"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Últimas 10 ediciones en PDF"
+                        android:textSize="13sp" android:textColor="#78909C"/>
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="24dp" android:layout_height="24dp"
+                    android:src="@drawable/ic_flecha" android:contentDescription="Abrir"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Espacio flexible + pie -->
+        <Space
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:minHeight="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:paddingTop="24dp" android:paddingBottom="32dp"
+            android:text="Universidad Técnica Estatal de Quevedo · uteq.edu.ec"
+            android:textSize="12sp" android:textColor="#90A4AE"/>
+    </LinearLayout>
+</ScrollView>

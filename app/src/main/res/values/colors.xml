@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="uteq_verde">#2E7D32</color>
+    <color name="uteq_verde_claro">#4CAF50</color>
+    <color name="uteq_amarillo">#F9C80E</color>
+    <color name="texto">#424242</color>
+    <color name="enlace">#5E4BB5</color>
+    <color name="fondo">#FFFFFF</color>
+    <color name="fondo_revistas">#FCF5FF</color>
+    <color name="divisor">#DDDDDD</color>
+</resources>

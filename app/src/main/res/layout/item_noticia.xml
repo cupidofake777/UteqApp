@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:paddingVertical="14dp">
+
+    <TextView android:id="@+id/txtCategoria"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="18sp" android:textStyle="bold"/>
+
+    <TextView android:id="@+id/txtTitulo"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:textSize="17sp" android:textStyle="bold"
+        android:textColor="@color/texto"/>
+
+    <ImageView android:id="@+id/imgPortada"
+        android:layout_width="match_parent" android:layout_height="200dp"
+        android:layout_marginTop="10dp" android:layout_marginHorizontal="24dp"
+        android:scaleType="centerCrop" android:contentDescription="Portada"/>
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:gravity="center_vertical">
+        <ImageView android:layout_width="32dp" android:layout_height="32dp"
+            android:src="@drawable/ic_calendar" android:contentDescription="Fecha"/>
+        <TextView android:id="@+id/txtFecha"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="16dp" android:textSize="17sp"
+            android:textStyle="bold" android:textColor="@color/texto"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+        <ImageView android:layout_width="32dp" android:layout_height="32dp"
+            android:src="@drawable/ic_web" android:contentDescription="Enlace"/>
+        <TextView android:id="@+id/txtEnlace"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginStart="16dp" android:textSize="15sp"
+            android:textStyle="bold" android:textColor="@color/enlace"/>
+    </LinearLayout>
+</LinearLayout>
