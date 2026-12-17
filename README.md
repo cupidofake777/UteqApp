@@ -10,6 +10,19 @@ con adaptadores personalizados y **Glide** para cargar imágenes desde Internet.
 |:---:|:---:|:---:|:---:|
 | <img src="capturas/01_menu.webp" width="200"> | <img src="capturas/02_noticias.webp" width="200"> | <img src="capturas/03_videos.webp" width="200"> | <img src="capturas/04_revistas.webp" width="200"> |
 
+## Capturas – Tema 8 (flujo de navegación)
+
+| 1. Inicio | 2. Menú lateral | 3. Clientes | 4. Detalle (flecha ←) |
+|:---:|:---:|:---:|:---:|
+| <img src="capturas/tema8/01_inicio.png" width="160"> | <img src="capturas/tema8/02_menu_lateral.png" width="160"> | <img src="capturas/tema8/03_clientes.png" width="160"> | <img src="capturas/tema8/04_detalle.png" width="160"> |
+| **5. Atrás → Clientes** | **6. Productos** | **7. TikTok UTEQ** | **8. Noticias UTEQ** |
+| <img src="capturas/tema8/05_atras_a_clientes.png" width="160"> | <img src="capturas/tema8/06_productos.png" width="160"> | <img src="capturas/tema8/07_tiktok.png" width="160"> | <img src="capturas/tema8/08_noticias.png" width="160"> |
+| **9. Revistas UTEQ** | **10. Videos UTEQ** | **11. Menú ⋮ de la Toolbar** | **12. Rotación (conserva destino)** |
+| <img src="capturas/tema8/09_revistas.png" width="160"> | <img src="capturas/tema8/10_videos.png" width="160"> | <img src="capturas/tema8/11_menu_toolbar.png" width="160"> | <img src="capturas/tema8/12_rotacion.png" width="240"> |
+
+> Las listas de Noticias, Revistas y Videos aparecen vacías porque el proyecto de Supabase
+> proporcionado por el docente estaba pausado al momento de tomar las capturas.
+
 ## Funcionalidades
 
 | Interfaz | Tabla Supabase | Datos mostrados | Orden |
