@@ -40,6 +40,12 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
 
+    // Tema 8: Toolbar, NavigationView y Fragments
+    implementation(libs.androidx.drawerlayout)
+    implementation(libs.androidx.navigation.fragment)
+    implementation(libs.androidx.navigation.ui)
+    implementation(libs.circleimageview)
+
     // Supabase SDK (Kotlin)
     implementation(platform("io.github.jan-tennert.supabase:bom:3.1.4"))
     implementation("io.github.jan-tennert.supabase:postgrest-kt")

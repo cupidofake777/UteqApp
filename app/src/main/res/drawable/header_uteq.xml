@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo institucional de la cabecera del menú lateral: degradado verde + escudo UTEQ -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <size android:width="360dp" android:height="200dp"/>
+            <gradient android:angle="315"
+                android:startColor="#1B5E20" android:endColor="#43A047"/>
+        </shape>
+    </item>
+    <item android:gravity="end|center_vertical" android:right="24dp"
+        android:width="96dp" android:height="96dp"
+        android:drawable="@drawable/escudo_uteq"/>
+</layer-list>

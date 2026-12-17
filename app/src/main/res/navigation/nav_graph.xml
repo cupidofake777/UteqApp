@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment android:id="@+id/homeFragment"
+        android:name="ec.edu.uteq.noticias.ui.HomeFragment"
+        android:label="@string/menu_inicio" />
+
+    <fragment android:id="@+id/clientesFragment"
+        android:name="ec.edu.uteq.noticias.ui.ClientesFragment"
+        android:label="@string/menu_clientes">
+        <action android:id="@+id/action_clientes_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/productosFragment"
+        android:name="ec.edu.uteq.noticias.ui.ProductosFragment"
+        android:label="@string/menu_productos" />
+
+    <fragment android:id="@+id/noticiasFragment"
+        android:name="ec.edu.uteq.noticias.ui.NoticiasFragment"
+        android:label="@string/menu_noticias" />
+
+    <fragment android:id="@+id/revistasFragment"
+        android:name="ec.edu.uteq.noticias.ui.RevistasFragment"
+        android:label="@string/menu_revistas" />
+
+    <fragment android:id="@+id/videosFragment"
+        android:name="ec.edu.uteq.noticias.ui.VideosFragment"
+        android:label="@string/menu_videos" />
+
+    <fragment android:id="@+id/tiktokFragment"
+        android:name="ec.edu.uteq.noticias.ui.TikTokFragment"
+        android:label="@string/menu_tiktok" />
+
+    <!-- Destino secundario: no está en el menú lateral, la Toolbar muestra la flecha Up -->
+    <fragment android:id="@+id/detalleFragment"
+        android:name="ec.edu.uteq.noticias.ui.DetalleFragment"
+        android:label="@string/titulo_detalle" />
+</navigation>

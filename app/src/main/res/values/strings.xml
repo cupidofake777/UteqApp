@@ -1,3 +1,30 @@
 <resources>
     <string name="app_name">UteqApp</string>
+
+    <!-- Menú lateral / títulos de la Toolbar -->
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_clientes">Clientes</string>
+    <string name="menu_productos">Productos</string>
+    <string name="menu_noticias">Noticias UTEQ</string>
+    <string name="menu_revistas">Revistas UTEQ</string>
+    <string name="menu_videos">Videos UTEQ</string>
+    <string name="menu_tiktok">TikTok UTEQ</string>
+    <string name="titulo_detalle">Detalle del cliente</string>
+
+    <!-- Cabecera del menú lateral -->
+    <string name="nombre_usuario">Santiago Loor</string>
+    <string name="cabecera_descripcion">Fondo institucional UTEQ</string>
+    <string name="drawer_abrir">Abrir menú</string>
+    <string name="drawer_cerrar">Cerrar menú</string>
+
+    <!-- Fragments -->
+    <string name="texto_clientes">CLIENTES</string>
+    <string name="texto_productos">PRODUCTOS</string>
+    <string name="texto_tiktok">TIKTOK UTEQ</string>
+    <string name="texto_detalle">Detalle del Cliente</string>
+    <string name="boton_ver_detalles">Ver Detalles</string>
+    <string name="boton_volver_inicio">Volver a Inicio</string>
+
+    <!-- Toolbar -->
+    <string name="accion_info">Información</string>
 </resources>
